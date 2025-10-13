@@ -1,5 +1,7 @@
 # Welcome to the VASP-scripts Wiki!
 by Felipe Gonzalez
+![VASP Scripts Banner](https://raw.githubusercontent.com/fgonzcat/VASP-scripts/main/VASPscripts.png)
+
 
 This repository contains a collection of Bash utilities to post-process and analyze **VASP** simulation outputs.  
 The scripts are designed to simplify the extraction of thermodynamic and statistical information from **molecular dynamics** and **static calculations**.
